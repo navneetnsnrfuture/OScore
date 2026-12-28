@@ -1,0 +1,2 @@
+# Contributing
+Use a feature branch; add tests for changes and document data sources or limitations. Run the tests and build in the README. Use synthetic fixtures for security, product and functional tests. Never commit secrets, customer data, genuine identifiers, authentication cookies, signed URLs, production reports, or scan results. Do not probe systems without authorization. Changes to scoring must update the scoring version and explain weight choices. All contributions are under Apache-2.0.

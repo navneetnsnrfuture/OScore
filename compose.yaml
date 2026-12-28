@@ -1,0 +1,33 @@
+services:
+  backend:
+    build: ./backend
+    environment:
+      OSCORE_DB: /data/oscore.sqlite
+    volumes: [reports:/data]
+    read_only: true
+    tmpfs: ["/tmp:rw,noexec,nosuid,size=16m"]
+    cap_drop: ["ALL"]
+    security_opt: ["no-new-privileges:true"]
+    pids_limit: 64
+    mem_limit: 256m
+    cpus: 0.5
+    restart: unless-stopped
+    networks: [audit]
+  frontend:
+    build: ./frontend
+    environment:
+      OSCORE_API_URL: http://backend:8000
+    ports: ["127.0.0.1:3000:3000"]
+    depends_on: [backend]
+    read_only: true
+    tmpfs: ["/tmp:rw,noexec,nosuid,size=64m"]
+    cap_drop: ["ALL"]
+    security_opt: ["no-new-privileges:true"]
+    pids_limit: 96
+    mem_limit: 512m
+    restart: unless-stopped
+    networks: [audit]
+networks:
+  audit: {}
+volumes:
+  reports: {}
