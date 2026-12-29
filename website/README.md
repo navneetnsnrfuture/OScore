@@ -1,0 +1,4 @@
+# Static web edition
+This dependency-free static website contains only HTML, CSS, JS and local assets. No server, function, URL fetch, database, account, API connection, analytics or tracker. Its browser-only link structure tool does not perform DNS/TLS/metadata/reputation checks or produce a score. JSON report files are read locally and never uploaded. The full OScore engine remains the repository's existing Next.js + FastAPI + SQLite app; follow the root README for local installation. Public open-source release evidence links refer to the full engine, not the static web edition.
+
+Serve website/ with any static web server, or deploy only its static files to Vercel, using no framework and no build/install command. vercel.json sets security headers including connect-src 'none', form-action 'none', and frame-ancestors 'none'. Never deploy backend code as an unrestricted Vercel function. The website does not claim hosted arbitrary URL scanning.
