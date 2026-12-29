@@ -1,7 +1,7 @@
 name: OScore static web verification
 on:
   push:
-    branches: [feature/vercel-static-site]
+    branches: [main, feature/vercel-static-site]
 permissions:
   contents: read
 jobs:

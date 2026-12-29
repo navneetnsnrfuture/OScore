@@ -1,7 +1,7 @@
 # OScore
 **Check Before You Click.**
 
-Open-source, explainable public URL hygiene auditor. Next.js/TypeScript/Tailwind frontend, FastAPI/Python backend, SQLite, and a bounded in-process job queue. No paid API, external database, sign-in, or remote browser is required. Target hostname (not yet deployed): `https://0score.nsnrfuture.com` (digit zero).
+Open-source, explainable public URL hygiene auditor. Next.js/TypeScript/Tailwind frontend, FastAPI/Python backend, SQLite, and a bounded in-process job queue. No paid API, external database, sign-in, or remote browser is required. Public web edition: [0score.nsnrfuture.com](https://0score.nsnrfuture.com/) (digit zero). It hosts browser-only URL structure inspection, local JSON report viewing and self-hosting documentation. Full remote URL analysis is **not hosted**; run the existing local engine below. See [static website source](website/README.md).
 
 **OScore is not an antivirus, phishing detector, compliance certificate, or trust guarantee.** It measures narrowly defined observed public-page signals. A site with a high score can still be malicious or misleading.
 
